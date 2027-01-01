@@ -1,6 +1,6 @@
 # PLR110 icon packs
 
-original icon packs from a bunch of android skins extracted from original firmwares, i made them so that i can use them in third party launchers, so that i can have more options
+genuine icon packs from various android skins and also from ios, extracted from official firmware 😀.
 
 ## packs
 
