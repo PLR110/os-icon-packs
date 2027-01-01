@@ -11,6 +11,7 @@ genuine icon packs from various android skins and also from ios, extracted from 
 - magicos 11 icons
 - ios 27 icons
 - oxygenos 16 icons
+- oxygenos 14 icons
 - coloros 15 icons
 - coloros 17 icons
 
