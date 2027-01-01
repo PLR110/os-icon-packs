@@ -15,6 +15,11 @@ genuine icon packs from various android skins and also from ios, extracted from 
 - coloros 15 icons
 - coloros 17 icons
 - coloros 14 icons
+- miui 14 icons
+- hyperos 2 icons
+- hyperos 3 icons
+- pixel icons
+- ios 18 icons
 
 download the apks from the latest release
 
