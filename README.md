@@ -12,6 +12,7 @@ genuine icon packs from various android skins and also from ios, extracted from 
 - ios 27 icons
 - oxygenos 16 icons
 - coloros 15 icons
+- coloros 17 icons
 
 download the apks from the latest release
 
