@@ -20,6 +20,7 @@ genuine icon packs from various android skins and also from ios, extracted from 
 - hyperos 3 icons
 - pixel icons
 - ios 18 icons
+- flyme 12 icons
 
 download the apks from the latest release
 
