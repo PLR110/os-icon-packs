@@ -1,11 +1,11 @@
-# os-icon-packs
+# PLR110 icon packs
 
-genuine icon packs from various andoird skins and from ios, extracted from their official firmware 😉.
+genuine icon packs from various android skins and also from ios, extracted from official firmware 😉.
 
 ## packs
 
-- harmonyos icons,
-- hyperos icons
+- harmonyos 7 icons,
+- hyperos 4 icons
 - originos 6 icons
 - one ui 9 icons
 - magicos 11 icons
@@ -13,19 +13,19 @@ genuine icon packs from various andoird skins and from ios, extracted from their
 - oxygenos 16 icons
 - coloros 15 icons
 
-download the apks from the latest release.
+download the apks from the latest release
 
 ## how to apply
 
-• ColorOS: long press an empty spot on the home screen, tap wallpapers and style, tap icons, pick the pack, tap apply.
+• ColorOS: long press an empty spot on the home screen, tap wallpapers and style, tap icons, pick the pack, tap apply
 
-• HyperOS: custom icon packs cannot be applied directly, you need a theme from the xiaomi theme store. I can make a .mtz theme but the theme would stay on only for some minutes then it will revert to your default theme so no point.
+• HyperOS: custom icon packs cannot be applied directly, you need a theme from the xiaomi theme store. I can make a .mtz theme but the theme would stay on only for some minutes then it will revert to your default theme so no point
 
-• OneUI: open good lock, open theme park, tap icon, tap create new, tap iconpack, pick the pack under third party icon packs, apply.
+• OneUI: open good lock, open theme park, tap icon, tap create new, tap iconpack, pick the pack under third party icon packs, apply
 
-• Magic OS: custom icon packs cannot be applied directly, convert the pack to a .hnt theme.
+• Magic OS: custom icon packs cannot be applied directly, convert the pack to a .hnt theme
 
-• Stock android (Pixels), the native launcher does not support third party icon packs, use a third party launcher like nova, lawnchair or niagara set as the home app.
+• Stock android (Pixels), the native launcher does not support third party icon packs, use a third party launcher like nova, lawnchair or niagara set as the home app
 
 and the rest idk, figure it out for yourself 👍
 
