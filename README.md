@@ -20,7 +20,7 @@ download the apks from the latest release
 
 • ColorOS: long press an empty spot on the home screen, tap wallpapers and style, tap icons, pick the pack, tap apply
 
-• HyperOS: custom icon packs cannot be applied directly, you need a theme from the xiaomi theme store. I can make a .mtz theme but the theme would stay on only for some minutes then it will revert to your default theme so no point
+• HyperOS: custom icon packs cannot be applied directly, you need a theme. i can make a mtz theme but i m too lazy 
 
 • OneUI: open good lock, open theme park, tap icon, tap create new, tap iconpack, pick the pack under third party icon packs, apply
 
