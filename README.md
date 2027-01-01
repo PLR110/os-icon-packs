@@ -24,6 +24,8 @@ genuine icon packs from various android skins and also from ios, extracted from 
 
 download the apks from the latest release
 
+![preview](preview.gif)
+
 ## how to apply
 
 • ColorOS: long press an empty spot on the home screen, tap wallpapers and style, tap icons, pick the pack, tap apply
