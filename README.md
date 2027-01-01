@@ -23,7 +23,7 @@ download the apks from the latest release
 
 • OneUI: open good lock, open theme park, tap icon, tap create new, tap iconpack, pick the pack under third party icon packs, apply
 
-• Magic OS: custom icon packs cannot be applied directly, convert the pack to a .hnt theme
+• Magic OS: custom icon packs cannot be applied directly, convert the pack to a .hnt theme. uze tzii magic themer from github
 
 • Stock android (Pixels), the native launcher does not support third party icon packs, use a third party launcher like nova, lawnchair or niagara set as the home app
 
