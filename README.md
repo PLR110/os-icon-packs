@@ -14,6 +14,7 @@ genuine icon packs from various android skins and also from ios, extracted from 
 - hyperos 4 icons
 - miui 14 icons
 - originos 6 icons
+- originos 6 exquisite icons
 - one ui 9 icons
 - magicos 11 icons
 - harmonyos 7 icons
