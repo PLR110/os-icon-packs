@@ -22,7 +22,7 @@ genuine icon packs from various android skins and also from ios, extracted from 
 - ios 18 icons
 - ios 27 icons
 
-download the apks from the latest release
+download the apks from the latest release. not all apks show up so press on the show more releases at the bottom
 
 ![preview](preview.gif)
 
